@@ -15,9 +15,9 @@ Stripe authenticates your API requests using your account's API keys. If a reque
 
 ## Responses and Requests
 List 
-*
-*
-*
+*.  
+*.  
+*.  
 
 ## API key functions
 As a developer using Strip you can:
