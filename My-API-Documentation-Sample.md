@@ -31,4 +31,4 @@ As a developer using Strip you can:
 End-point for this operation is:
 `{{collectionId}}`
 
-**Note: **A webhook is an endpoint on your server that receives requests from Stripe.
+<b>Note:</b> A webhook is an endpoint on your server that receives requests from Stripe.
