@@ -22,3 +22,8 @@ List
 ## API key functions
 As a developer using Strip you can:
 * Check balance on credit card
+
+### Get operation
+
+`GET` operation is available for this request
+End-point for this operation is:
