@@ -27,5 +27,7 @@ As a developer using Strip you can:
 
 ### Get operation
 
-`GET` operation is available for this request
+`GET` operation is available for this request.    
 End-point for this operation is:
+
+**Note: **A webhook is an endpoint on your server that receives requests from Stripe.
